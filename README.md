@@ -6,7 +6,7 @@
 
 A sleek, animated Vue.js web application that visualizes a user's GitHub contribution history over the last 14 days using the GitHub Public Events API. It features custom reactive SVG spline charts with smooth line-drawing effects.
 
-##  🚀 Live Demo
+## 🚀 Live Demo
 See the app in action here: [Live Preview](https://OkamiCoder.github.io/GithubGraph/) *(Replace this link after enabling GitHub Pages)*
 
 ## ✨ Features
