@@ -3,7 +3,7 @@
 <p>
   <img src="./assets/banner.png" alt="project banner" width="100%">
 </p>
-
+ 
 A sleek, animated Vue.js web application that visualizes a user's GitHub contribution history over the last 14 days using the GitHub Public Events API. It features custom reactive SVG spline charts with smooth line-drawing effects.
 
 ## 🚀 Live Demo
