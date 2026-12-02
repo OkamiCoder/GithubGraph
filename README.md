@@ -8,7 +8,7 @@ A sleek, animated Vue.js web application that visualizes a user's GitHub contrib
 
 ## 🚀 Live Demo
 See the app in action here: [Live Preview](https://OkamiCoder.github.io/GithubGraph/) *(Replace this link after enabling GitHub Pages)*
-   
+    
 ## ✨ Features
 * **14-Day Activity Pulse:** Aggregates weighted GitHub public events (commits, PRs, issues, releases) into a daily timeline.
 * **Reactive SVG Spline Chart:** Custom-built chart component featuring smooth cubic-bezier curve calculations, interactive hover states (`<title>`), and elegant CSS animations.
